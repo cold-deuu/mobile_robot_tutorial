@@ -1,0 +1,17 @@
+{"time":"2025-11-07T12:51:03.791347426+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T12:51:04.107264553+09:00","level":"INFO","msg":"stream: created new stream","id":"foszvrmv"}
+{"time":"2025-11-07T12:51:04.107320368+09:00","level":"INFO","msg":"handler: started","stream_id":"foszvrmv"}
+{"time":"2025-11-07T12:51:04.107342358+09:00","level":"INFO","msg":"stream: started","id":"foszvrmv"}
+{"time":"2025-11-07T12:51:04.107436394+09:00","level":"INFO","msg":"sender: started","stream_id":"foszvrmv"}
+{"time":"2025-11-07T12:51:04.107439958+09:00","level":"INFO","msg":"writer: started","stream_id":"foszvrmv"}
+{"time":"2025-11-07T12:51:04.565203694+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-07T12:51:04.773160164+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-11-07T12:51:04.881170896+09:00","level":"INFO","msg":"stream: closing","id":"foszvrmv"}
+{"time":"2025-11-07T12:51:04.915652108+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":41}
+{"time":"2025-11-07T12:51:14.680679834+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-11-07T12:51:14.680723842+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/h1_flat/2025-11-07_12-50-42/summaries\")","namespace":""}
+{"time":"2025-11-07T12:51:14.680964012+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/h1_flat/2025-11-07_12-50-42/summaries/events.out.tfevents.1762487464.home-MS-7D96","runPath":"logs/rl_games/h1_flat/2025-11-07_12-50-42/summaries/events.out.tfevents.1762487464.home-MS-7D96"}
+{"time":"2025-11-07T12:51:15.190638179+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-07T12:51:15.409794823+09:00","level":"INFO","msg":"handler: closed","stream_id":"foszvrmv"}
+{"time":"2025-11-07T12:51:15.409836577+09:00","level":"INFO","msg":"sender: closed","stream_id":"foszvrmv"}
+{"time":"2025-11-07T12:51:15.409841354+09:00","level":"INFO","msg":"stream: closed","id":"foszvrmv"}

@@ -1,0 +1,1324 @@
+_wandb:
+    value:
+        cli_version: 0.22.3
+        code_path: code/train.py
+        e:
+            2819md2a9lgd2ddltiel78dc5pa6gush:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 24
+                cpu_count_logical: 32
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "3936290357248"
+                        used: "75092180992"
+                email: lee081847@gmail.com
+                executable: /home/home/miniconda3/envs/env_isaaclab/bin/python3
+                gpu: NVIDIA RTX 6000 Ada Generation
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 18176
+                      memoryTotal: "51527024640"
+                      name: NVIDIA RTX 6000 Ada Generation
+                      uuid: GPU-8a0f9ac0-9ffd-a378-a5d6-a5f9e9d004d7
+                host: home-MS-7D96
+                memory:
+                    total: "100934082560"
+                os: Linux-6.8.0-87-generic-x86_64-with-glibc2.35
+                program: /home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/train.py
+                python: CPython 3.11.14
+                root: /home/home/cold_deuu/rl_tutorial/h12_walk_tutorial
+                startedAt: "2025-11-07T11:36:40.267779Z"
+                writerId: 2819md2a9lgd2ddltiel78dc5pa6gush
+        m: []
+        python_version: 3.11.14
+        t:
+            "1":
+                - 1
+                - 30
+                - 41
+                - 50
+                - 105
+            "2":
+                - 1
+                - 30
+                - 41
+                - 50
+                - 105
+            "3":
+                - 13
+                - 35
+            "4": 3.11.14
+            "5": 0.22.3
+            "12": 0.22.3
+            "13": linux-x86_64
+agent_cfg:
+    value:
+        params:
+            algo:
+                name: a2c_continuous
+            config:
+                bounds_loss_coef: 0.0001
+                clip_value: true
+                critic_coef: 4
+                device: cuda:0
+                device_name: cuda:0
+                e_clip: 0.2
+                entropy_coef: 0.01
+                env_name: rlgpu
+                full_experiment_name: 2025-11-07_20-36-18
+                gamma: 0.99
+                grad_norm: 1
+                horizon_length: 32
+                kl_threshold: 0.01
+                learning_rate: "1e-3"
+                lr_schedule: adaptive
+                max_epochs: 10000
+                mini_epochs: 8
+                minibatch_size: 16384
+                mixed_precision: false
+                multi_gpu: false
+                name: h1_flat
+                normalize_advantage: true
+                normalize_input: true
+                normalize_value: true
+                num_actors: 4096
+                ppo: true
+                reward_shaper:
+                    scale_value: 1
+                save_best_after: 50
+                save_frequency: 25
+                score_to_win: 20000
+                seq_length: 4
+                tau: 0.95
+                train_dir: logs/rl_games/h1_flat
+                truncate_grads: true
+                wandb_entity: lee081847
+                wandb_group: IsaacLab_H12_Locomotion_Group
+                wandb_project: IsaacLab_H12_Locomotion_Test
+            env:
+                clip_actions: 1
+                clip_observations: 5
+            load_checkpoint: false
+            load_path: ""
+            model:
+                name: continuous_a2c_logstd
+            network:
+                mlp:
+                    activation: elu
+                    d2rl: false
+                    initializer:
+                        name: default
+                    regularizer:
+                        name: None
+                    units:
+                        - 128
+                        - 128
+                        - 128
+                name: actor_critic
+                separate: false
+                space:
+                    continuous:
+                        fixed_sigma: true
+                        mu_activation: None
+                        mu_init:
+                            name: default
+                        sigma_activation: None
+                        sigma_init:
+                            name: const_initializer
+                            val: 0
+            seed: 42
+env_cfg:
+    value:
+        actions:
+            joint_pos:
+                asset_name: robot
+                class_type: isaaclab.envs.mdp.actions.joint_actions:JointPositionAction
+                clip: null
+                debug_vis: false
+                joint_names:
+                    - .*
+                offset: 0
+                preserve_order: false
+                scale: 0.25
+                use_default_offset: true
+        commands:
+            base_velocity:
+                asset_name: robot
+                class_type: isaaclab.envs.mdp.commands.velocity_command:UniformVelocityCommand
+                current_vel_visualizer_cfg:
+                    markers:
+                        arrow:
+                            activate_contact_sensors: false
+                            articulation_props: null
+                            collision_props: null
+                            copy_from_source: true
+                            deformable_props: null
+                            fixed_tendons_props: null
+                            func: isaaclab.sim.spawners.from_files.from_files:spawn_from_usd
+                            joint_drive_props: null
+                            mass_props: null
+                            rigid_props: null
+                            scale:
+                                - 0.5
+                                - 0.5
+                                - 0.5
+                            semantic_tags: null
+                            spatial_tendons_props: null
+                            usd_path: https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/UIElements/arrow_x.usd
+                            variants: null
+                            visible: true
+                            visual_material:
+                                diffuse_color:
+                                    - 0
+                                    - 0
+                                    - 1
+                                emissive_color:
+                                    - 0
+                                    - 0
+                                    - 0
+                                func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+                                metallic: 0
+                                opacity: 1
+                                roughness: 0.5
+                            visual_material_path: material
+                    prim_path: /Visuals/Command/velocity_current
+                debug_vis: true
+                goal_vel_visualizer_cfg:
+                    markers:
+                        arrow:
+                            activate_contact_sensors: false
+                            articulation_props: null
+                            collision_props: null
+                            copy_from_source: true
+                            deformable_props: null
+                            fixed_tendons_props: null
+                            func: isaaclab.sim.spawners.from_files.from_files:spawn_from_usd
+                            joint_drive_props: null
+                            mass_props: null
+                            rigid_props: null
+                            scale:
+                                - 0.5
+                                - 0.5
+                                - 0.5
+                            semantic_tags: null
+                            spatial_tendons_props: null
+                            usd_path: https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Props/UIElements/arrow_x.usd
+                            variants: null
+                            visible: true
+                            visual_material:
+                                diffuse_color:
+                                    - 0
+                                    - 1
+                                    - 0
+                                emissive_color:
+                                    - 0
+                                    - 0
+                                    - 0
+                                func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+                                metallic: 0
+                                opacity: 1
+                                roughness: 0.5
+                            visual_material_path: material
+                    prim_path: /Visuals/Command/velocity_goal
+                heading_command: false
+                heading_control_stiffness: 1
+                ranges:
+                    ang_vel_z:
+                        - -0.5
+                        - 0.5
+                    heading: null
+                    lin_vel_x:
+                        - -0.3
+                        - 1
+                    lin_vel_y:
+                        - -0.3
+                        - 0.3
+                rel_heading_envs: 1
+                rel_standing_envs: 0.02
+                resampling_time_range:
+                    - 10
+                    - 10
+        curriculum: null
+        decimation: 4
+        episode_length_s: 20
+        events:
+            add_base_mass:
+                func: isaaclab.envs.mdp.events:randomize_rigid_body_mass
+                interval_range_s: null
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: startup
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*torso.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    mass_distribution_params:
+                        - -1
+                        - 3
+                    operation: add
+            base_com:
+                func: isaaclab.envs.mdp.events:randomize_rigid_body_com
+                interval_range_s: null
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: startup
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*torso.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    com_range:
+                        x:
+                            - -0.05
+                            - 0.05
+                        "y":
+                            - -0.05
+                            - 0.05
+                        z:
+                            - -0.01
+                            - 0.01
+            base_external_force_torque:
+                func: isaaclab.envs.mdp.events:apply_external_force_torque
+                interval_range_s: null
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: reset
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*torso.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    force_range:
+                        - 0
+                        - 0
+                    torque_range:
+                        - -0
+                        - 0
+            physics_material:
+                func: isaaclab.envs.mdp.events:randomize_rigid_body_material
+                interval_range_s: null
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: startup
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    dynamic_friction_range:
+                        - 0.6
+                        - 0.6
+                    num_buckets: 64
+                    restitution_range:
+                        - 0
+                        - 0
+                    static_friction_range:
+                        - 0.8
+                        - 0.8
+            push_robot:
+                func: isaaclab.envs.mdp.events:push_by_setting_velocity
+                interval_range_s:
+                    - 10
+                    - 15
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: interval
+                params:
+                    velocity_range:
+                        x:
+                            - -0.5
+                            - 0.5
+                        "y":
+                            - -0.5
+                            - 0.5
+            reset_base:
+                func: isaaclab.envs.mdp.events:reset_root_state_uniform
+                interval_range_s: null
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: reset
+                params:
+                    pose_range:
+                        x:
+                            - -0.5
+                            - 0.5
+                        "y":
+                            - -0.5
+                            - 0.5
+                        yaw:
+                            - -3.14
+                            - 3.14
+                    velocity_range:
+                        pitch:
+                            - -0.5
+                            - 0.5
+                        roll:
+                            - -0.5
+                            - 0.5
+                        x:
+                            - -0.5
+                            - 0.5
+                        "y":
+                            - -0.5
+                            - 0.5
+                        yaw:
+                            - -0.5
+                            - 0.5
+                        z:
+                            - -0.5
+                            - 0.5
+            reset_robot_joints:
+                func: isaaclab.envs.mdp.events:reset_joints_by_scale
+                interval_range_s: null
+                is_global_time: false
+                min_step_count_between_reset: 0
+                mode: reset
+                params:
+                    position_range:
+                        - 0.5
+                        - 1.5
+                    velocity_range:
+                        - 0
+                        - 0
+        export_io_descriptors: false
+        is_finite_horizon: false
+        log_dir: logs/rl_games/h1_flat/2025-11-07_20-36-18
+        observations:
+            policy:
+                base_ang_vel:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:base_ang_vel
+                    history_length: 0
+                    modifiers: null
+                    noise:
+                        func: isaaclab.utils.noise.noise_model:uniform_noise
+                        n_max: 0.2
+                        n_min: -0.2
+                        operation: add
+                    scale: 0.25
+                base_lin_vel:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:base_lin_vel
+                    history_length: 0
+                    modifiers: null
+                    noise:
+                        func: isaaclab.utils.noise.noise_model:uniform_noise
+                        n_max: 0.1
+                        n_min: -0.1
+                        operation: add
+                    scale: 2
+                concatenate_dim: -1
+                concatenate_terms: true
+                enable_corruption: true
+                flatten_history_dim: true
+                gait_phase:
+                    clip: null
+                    flatten_history_dim: true
+                    func: locomotion.mdp.observation:gait_phase
+                    history_length: 0
+                    modifiers: null
+                    noise: null
+                    params:
+                        period: 0.6
+                    scale: null
+                history_length: null
+                joint_pos_rel:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:joint_pos_rel
+                    history_length: 0
+                    modifiers: null
+                    noise:
+                        func: isaaclab.utils.noise.noise_model:uniform_noise
+                        n_max: 0.01
+                        n_min: -0.01
+                        operation: add
+                    scale: 1
+                joint_vel_rel:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:joint_vel_rel
+                    history_length: 0
+                    modifiers: null
+                    noise:
+                        func: isaaclab.utils.noise.noise_model:uniform_noise
+                        n_max: 1.5
+                        n_min: -1.5
+                        operation: add
+                    scale: 0.05
+                last_action:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:last_action
+                    history_length: 0
+                    modifiers: null
+                    noise: null
+                    scale: null
+                projected_gravity:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:projected_gravity
+                    history_length: 0
+                    modifiers: null
+                    noise:
+                        func: isaaclab.utils.noise.noise_model:uniform_noise
+                        n_max: 0.05
+                        n_min: -0.05
+                        operation: add
+                    scale: null
+                velocity_commands:
+                    clip: null
+                    flatten_history_dim: true
+                    func: isaaclab.envs.mdp.observations:generated_commands
+                    history_length: 0
+                    modifiers: null
+                    noise: null
+                    params:
+                        command_name: base_velocity
+                    scale: null
+        recorders:
+            dataset_export_dir_path: /tmp/isaaclab/logs
+            dataset_export_mode:
+                _name_: EXPORT_ALL
+                _sort_order_: 1
+                _value_: 1
+            dataset_file_handler_class_type: isaaclab.utils.datasets.hdf5_dataset_file_handler:HDF5DatasetFileHandler
+            dataset_filename: dataset
+            export_in_record_pre_reset: true
+        rerender_on_reset: false
+        rewards:
+            rew_action_rate:
+                func: isaaclab.envs.mdp.rewards:action_rate_l2
+                weight: -0.01
+            rew_alive:
+                func: isaaclab.envs.mdp.rewards:is_alive
+                weight: 0.15
+            rew_ang_vel_xy:
+                func: isaaclab.envs.mdp.rewards:ang_vel_xy_l2
+                weight: -0.5
+            rew_base_height:
+                func: isaaclab.envs.mdp.rewards:base_height_l2
+                params:
+                    target_height: 1
+                weight: -10
+            rew_dof_acc:
+                func: isaaclab.envs.mdp.rewards:joint_acc_l2
+                weight: -2.5e-07
+            rew_dof_pos_limit:
+                func: isaaclab.envs.mdp.rewards:joint_pos_limits
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: null
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: .*
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                weight: -5
+            rew_dof_torque_limit:
+                func: isaaclab.envs.mdp.rewards:applied_torque_limits
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: null
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: .*
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                weight: 0
+            rew_dof_vel:
+                func: isaaclab.envs.mdp.rewards:joint_vel_l2
+                weight: -0.001
+            rew_dof_vel_limit:
+                func: isaaclab.envs.mdp.rewards:joint_vel_limits
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: null
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: .*
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    soft_ratio: 1
+                weight: 0
+            rew_feet_air_time:
+                func: locomotion.mdp.rewards:feet_air_time
+                params:
+                    command_name: base_velocity
+                    sensor_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*_ankle.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: contact_forces
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    threshold: 0.5
+                weight: 0
+            rew_feet_contact_no_vel:
+                func: locomotion.mdp.rewards:foot_contact_no_vel_reward
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*ankle_roll.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    sensor_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*ankle_roll.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: contact_forces
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                weight: -0.2
+            rew_feet_gait:
+                func: locomotion.mdp.rewards:feet_gait
+                params:
+                    offset:
+                        - 0
+                        - 0.5
+                    period: 1
+                    sensor_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*ankle_roll.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: contact_forces
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    threshold: 0.55
+                weight: 0.18
+            rew_feet_swing_height:
+                func: locomotion.mdp.rewards:foot_swing_height_reward
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*ankle_roll.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    sensor_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*ankle_roll.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: contact_forces
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                weight: -20
+            rew_gravity_projection:
+                func: isaaclab.envs.mdp.rewards:flat_orientation_l2
+                weight: -1
+            rew_hip_pos:
+                func: locomotion.mdp.rewards:hip_pos_reward
+                params:
+                    asset_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*hip.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: robot
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                weight: -1
+            rew_lin_vel_z:
+                func: isaaclab.envs.mdp.rewards:lin_vel_z_l2
+                weight: -2
+            rew_sumble:
+                func: locomotion.mdp.rewards:foot_stumble_reward
+                params:
+                    sensor_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*_ankle.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: contact_forces
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                weight: 0
+            rew_termination:
+                func: isaaclab.envs.mdp.rewards:is_terminated
+                weight: 0
+            rew_torques:
+                func: isaaclab.envs.mdp.rewards:joint_torques_l2
+                weight: -0.0001
+            rew_tracking_ang_vel:
+                func: isaaclab.envs.mdp.rewards:track_ang_vel_z_exp
+                params:
+                    command_name: base_velocity
+                    std: 0.5
+                weight: 0.5
+            rew_tracking_lin_vel:
+                func: isaaclab.envs.mdp.rewards:track_lin_vel_xy_exp
+                params:
+                    command_name: base_velocity
+                    std: 0.5
+                weight: 1
+        scene:
+            clone_in_fabric: false
+            contact_forces:
+                class_type: isaaclab.sensors.contact_sensor.contact_sensor:ContactSensor
+                debug_vis: true
+                filter_prim_paths_expr: []
+                force_threshold: 1
+                history_length: 3
+                max_contact_data_count_per_prim: 4
+                prim_path: /World/envs/env_.*/Robot/.*
+                track_air_time: true
+                track_contact_points: false
+                track_pose: false
+                update_period: 0.005
+                visualizer_cfg:
+                    markers:
+                        contact:
+                            activate_contact_sensors: false
+                            collision_props: null
+                            copy_from_source: true
+                            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+                            mass_props: null
+                            physics_material: null
+                            physics_material_path: material
+                            radius: 0.02
+                            rigid_props: null
+                            semantic_tags: null
+                            visible: true
+                            visual_material:
+                                diffuse_color:
+                                    - 1
+                                    - 0
+                                    - 0
+                                emissive_color:
+                                    - 0
+                                    - 0
+                                    - 0
+                                func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+                                metallic: 0
+                                opacity: 1
+                                roughness: 0.5
+                            visual_material_path: material
+                        no_contact:
+                            activate_contact_sensors: false
+                            collision_props: null
+                            copy_from_source: true
+                            func: isaaclab.sim.spawners.shapes.shapes:spawn_sphere
+                            mass_props: null
+                            physics_material: null
+                            physics_material_path: material
+                            radius: 0.02
+                            rigid_props: null
+                            semantic_tags: null
+                            visible: false
+                            visual_material:
+                                diffuse_color:
+                                    - 0
+                                    - 1
+                                    - 0
+                                emissive_color:
+                                    - 0
+                                    - 0
+                                    - 0
+                                func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+                                metallic: 0
+                                opacity: 1
+                                roughness: 0.5
+                            visual_material_path: material
+                    prim_path: /Visuals/ContactSensor
+            env_spacing: 2.5
+            filter_collisions: true
+            lazy_sensor_update: true
+            num_envs: 4096
+            replicate_physics: true
+            robot:
+                actuator_value_resolution_debug_print: false
+                actuators:
+                    arms:
+                        armature: null
+                        class_type: isaaclab.actuators.actuator_pd:ImplicitActuator
+                        damping:
+                            .*_elbow.*: 10
+                            .*_shoulder_pitch.*: 10
+                            .*_shoulder_roll.*: 10
+                            .*_shoulder_yaw.*: 10
+                            .*_wrist.*: 10
+                        dynamic_friction: null
+                        effort_limit: null
+                        effort_limit_sim: 300
+                        friction: null
+                        joint_names_expr:
+                            - .*_shoulder_pitch.*
+                            - .*_shoulder_roll.*
+                            - .*_shoulder_yaw.*
+                            - .*_elbow.*
+                            - .*_wrist.*
+                        stiffness:
+                            .*_elbow.*: 40
+                            .*_shoulder_pitch.*: 40
+                            .*_shoulder_roll.*: 40
+                            .*_shoulder_yaw.*: 40
+                            .*_wrist.*: 40
+                        velocity_limit: null
+                        velocity_limit_sim: null
+                        viscous_friction: null
+                    feet:
+                        armature: null
+                        class_type: isaaclab.actuators.actuator_pd:ImplicitActuator
+                        damping:
+                            .*_ankle.*: 4
+                        dynamic_friction: null
+                        effort_limit: null
+                        effort_limit_sim: 100
+                        friction: null
+                        joint_names_expr:
+                            - .*_ankle.*
+                        stiffness:
+                            .*_ankle.*: 20
+                        velocity_limit: null
+                        velocity_limit_sim: null
+                        viscous_friction: null
+                    legs:
+                        armature: null
+                        class_type: isaaclab.actuators.actuator_pd:ImplicitActuator
+                        damping:
+                            .*_hip_pitch.*: 5
+                            .*_hip_roll.*: 5
+                            .*_hip_yaw.*: 5
+                            .*_knee.*: 5
+                            torso.*: 5
+                        dynamic_friction: null
+                        effort_limit: null
+                        effort_limit_sim: 300
+                        friction: null
+                        joint_names_expr:
+                            - .*_hip_yaw.*
+                            - .*_hip_roll.*
+                            - .*_hip_pitch.*
+                            - .*_knee.*
+                            - torso.*
+                        stiffness:
+                            .*_hip_pitch.*: 200
+                            .*_hip_roll.*: 150
+                            .*_hip_yaw.*: 150
+                            .*_knee.*: 200
+                            torso.*: 200
+                        velocity_limit: null
+                        velocity_limit_sim: null
+                        viscous_friction: null
+                articulation_root_prim_path: null
+                class_type: isaaclab.assets.articulation.articulation:Articulation
+                collision_group: 0
+                debug_vis: false
+                init_state:
+                    ang_vel:
+                        - 0
+                        - 0
+                        - 0
+                    joint_pos:
+                        .*_ankle.*: -0.1
+                        .*_elbow.*: 0.52
+                        .*_hip_pitch.*: -0.28
+                        .*_hip_roll.*: 0
+                        .*_hip_yaw.*: 0
+                        .*_knee.*: 0.79
+                        .*_shoulder_pitch.*: 0.28
+                        .*_shoulder_roll.*: 0
+                        .*_shoulder_yaw.*: 0
+                        .*_wrist.*: 0
+                        torso.*: 0
+                    joint_vel:
+                        .*: 0
+                    lin_vel:
+                        - 0
+                        - 0
+                        - 0
+                    pos:
+                        - 0
+                        - 0
+                        - 1.05
+                    rot:
+                        - 1
+                        - 0
+                        - 0
+                        - 0
+                prim_path: /World/envs/env_.*/Robot
+                soft_joint_pos_limit_factor: 0.9
+                spawn:
+                    activate_contact_sensors: true
+                    articulation_props:
+                        articulation_enabled: null
+                        enabled_self_collisions: false
+                        fix_root_link: null
+                        sleep_threshold: null
+                        solver_position_iteration_count: 4
+                        solver_velocity_iteration_count: 4
+                        stabilization_threshold: null
+                    collision_props: null
+                    copy_from_source: true
+                    deformable_props: null
+                    fixed_tendons_props: null
+                    func: isaaclab.sim.spawners.from_files.from_files:spawn_from_usd
+                    joint_drive_props: null
+                    mass_props: null
+                    rigid_props:
+                        angular_damping: 0
+                        disable_gravity: false
+                        enable_gyroscopic_forces: null
+                        kinematic_enabled: null
+                        linear_damping: 0
+                        max_angular_velocity: 1000
+                        max_contact_impulse: null
+                        max_depenetration_velocity: 1
+                        max_linear_velocity: 1000
+                        retain_accelerations: false
+                        rigid_body_enabled: null
+                        sleep_threshold: null
+                        solver_position_iteration_count: null
+                        solver_velocity_iteration_count: null
+                        stabilization_threshold: null
+                    scale: null
+                    semantic_tags: null
+                    spatial_tendons_props: null
+                    usd_path: /home/home/cold_deuu/unitree_model/H1-2/h1_2/h1_2.usd
+                    variants: null
+                    visible: true
+                    visual_material: null
+                    visual_material_path: material
+            sky_light:
+                class_type: null
+                collision_group: 0
+                debug_vis: false
+                init_state:
+                    pos:
+                        - 0
+                        - 0
+                        - 0
+                    rot:
+                        - 1
+                        - 0
+                        - 0
+                        - 0
+                prim_path: /World/skyLight
+                spawn:
+                    color:
+                        - 0.75
+                        - 0.75
+                        - 0.75
+                    color_temperature: 6500
+                    copy_from_source: true
+                    enable_color_temperature: false
+                    exposure: 0
+                    func: isaaclab.sim.spawners.lights.lights:spawn_light
+                    intensity: 750
+                    normalize: false
+                    prim_type: DomeLight
+                    semantic_tags: null
+                    texture_file: null
+                    texture_format: automatic
+                    visible: true
+                    visible_in_primary_ray: true
+            terrain:
+                class_type: isaaclab.terrains.terrain_importer:TerrainImporter
+                collision_group: -1
+                debug_vis: false
+                env_spacing: 2.5
+                max_init_terrain_level: null
+                num_envs: 4096
+                physics_material:
+                    compliant_contact_damping: 0
+                    compliant_contact_stiffness: 0
+                    dynamic_friction: 1
+                    friction_combine_mode: multiply
+                    func: isaaclab.sim.spawners.materials.physics_materials:spawn_rigid_body_material
+                    restitution: 0
+                    restitution_combine_mode: multiply
+                    static_friction: 1
+                prim_path: /World/ground
+                terrain_generator: null
+                terrain_type: plane
+                usd_path: null
+                visual_material:
+                    diffuse_color:
+                        - 0
+                        - 0
+                        - 0
+                    emissive_color:
+                        - 0
+                        - 0
+                        - 0
+                    func: isaaclab.sim.spawners.materials.visual_materials:spawn_preview_surface
+                    metallic: 0
+                    opacity: 1
+                    roughness: 0.5
+        seed: 42
+        sim:
+            create_stage_in_memory: false
+            device: cuda:0
+            dt: 0.005
+            enable_scene_query_support: false
+            gravity:
+                - 0
+                - 0
+                - -9.81
+            physics_material:
+                compliant_contact_damping: 0
+                compliant_contact_stiffness: 0
+                dynamic_friction: 1
+                friction_combine_mode: multiply
+                func: isaaclab.sim.spawners.materials.physics_materials:spawn_rigid_body_material
+                restitution: 0
+                restitution_combine_mode: multiply
+                static_friction: 1
+            physics_prim_path: /physicsScene
+            physx:
+                bounce_threshold_velocity: 0.5
+                enable_ccd: false
+                enable_enhanced_determinism: false
+                enable_stabilization: false
+                friction_correlation_distance: 0.025
+                friction_offset_threshold: 0.04
+                gpu_collision_stack_size: 67108864
+                gpu_found_lost_aggregate_pairs_capacity: 33554432
+                gpu_found_lost_pairs_capacity: 2097152
+                gpu_heap_capacity: 67108864
+                gpu_max_num_partitions: 8
+                gpu_max_particle_contacts: 1048576
+                gpu_max_rigid_contact_count: 8388608
+                gpu_max_rigid_patch_count: 327680
+                gpu_max_soft_body_contacts: 1048576
+                gpu_temp_buffer_capacity: 16777216
+                gpu_total_aggregate_pairs_capacity: 2097152
+                max_position_iteration_count: 255
+                max_velocity_iteration_count: 255
+                min_position_iteration_count: 1
+                min_velocity_iteration_count: 0
+                solve_articulation_contact_last: false
+                solver_type: 1
+            render:
+                antialiasing_mode: null
+                carb_settings: null
+                dlss_mode: null
+                dome_light_upper_lower_strategy: null
+                enable_ambient_occlusion: null
+                enable_direct_lighting: null
+                enable_dl_denoiser: null
+                enable_dlssg: null
+                enable_global_illumination: null
+                enable_reflections: null
+                enable_shadows: null
+                enable_translucency: null
+                rendering_mode: null
+                samples_per_pixel: null
+            render_interval: 4
+            use_fabric: true
+        terminations:
+            base_contact:
+                func: isaaclab.envs.mdp.terminations:illegal_contact
+                params:
+                    sensor_cfg:
+                        body_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        body_names: .*torso.*
+                        fixed_tendon_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        fixed_tendon_names: null
+                        joint_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        joint_names: null
+                        name: contact_forces
+                        object_collection_ids:
+                            slice_start: null
+                            slice_step: null
+                            slice_stop: null
+                        object_collection_names: null
+                        preserve_order: false
+                    threshold: 0.8
+                time_out: false
+            base_height:
+                func: isaaclab.envs.mdp.terminations:root_height_below_minimum
+                params:
+                    minimum_height: 0.3
+                time_out: false
+            time_out:
+                func: isaaclab.envs.mdp.terminations:time_out
+                time_out: true
+        ui_window_class_type: isaaclab.envs.ui.manager_based_rl_env_window:ManagerBasedRLEnvWindow
+        viewer:
+            asset_name: null
+            body_name: null
+            cam_prim_path: /OmniverseKit_Persp
+            env_index: 0
+            eye:
+                - 7.5
+                - 7.5
+                - 7.5
+            lookat:
+                - 0
+                - 0
+                - 0
+            origin_type: world
+            resolution:
+                - 1280
+                - 720
+        wait_for_textures: true
+        xr: null

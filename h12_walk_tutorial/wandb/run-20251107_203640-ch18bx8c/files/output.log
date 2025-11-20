@@ -1,0 +1,67 @@
+Started to train
+Exact experiment name requested from command line: 2025-11-07_20-36-18
+seq_length: 4
+current training device: cuda:0
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py:261: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = torch.cuda.amp.GradScaler(enabled=self.mixed_precision)
+build mlp: 167
+RunningMeanStd:  (1,)
+RunningMeanStd:  (167,)
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `reset()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `reset()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+Error executing job with overrides: []
+Traceback (most recent call last):
+  File "/home/home/git/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/utils/hydra.py", line 101, in hydra_main
+    func(env_cfg, agent_cfg, *args, **kwargs)
+  File "/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/train.py", line 261, in main
+    runner.run({"train": True, "play": False, "sigma": train_sigma})
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 178, in run
+    self.run_train(args)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 149, in run_train
+    agent.train()
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 1351, in train
+    step_time, play_time, update_time, sum_time, a_losses, c_losses, b_losses, entropies, kls, last_lr, lr_mul = self.train_epoch()
+                                                                                                                 ^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 1207, in train_epoch
+    batch_dict = self.play_steps()
+                 ^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 771, in play_steps
+    self.obs, rewards, self.dones, infos = self.env_step(res_dict['actions'])
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 535, in env_step
+    obs, rewards, dones, infos = self.vec_env.step(actions)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/git/IsaacLab/source/isaaclab_rl/isaaclab_rl/rl_games/rl_games.py", line 394, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/git/IsaacLab/source/isaaclab_rl/isaaclab_rl/rl_games/rl_games.py", line 278, in step
+    obs_dict, rew, terminated, truncated, extras = self.env.step(actions)
+                                                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/wrappers/common.py", line 393, in step
+    return super().step(action)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/core.py", line 327, in step
+    return self.env.step(action)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/wrappers/common.py", line 283, in step
+    return env_step_passive_checker(self.env, action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py", line 207, in env_step_passive_checker
+    result = env.step(action)
+             ^^^^^^^^^^^^^^^^
+  File "/home/home/git/IsaacLab/source/isaaclab/isaaclab/envs/manager_based_rl_env.py", line 209, in step
+    self.reward_buf = self.reward_manager.compute(dt=self.step_dt)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/git/IsaacLab/source/isaaclab/isaaclab/managers/reward_manager.py", line 149, in compute
+    value = term_cfg.func(self._env, **term_cfg.params) * term_cfg.weight * dt
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/locomotion/mdp/rewards.py", line 167, in foot_contact_no_vel_reward
+    contact_force = contact_sensor.data.current_contact_forces[:, sensor_cfg.body_ids, :3]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ContactSensorData' object has no attribute 'current_contact_forces'
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

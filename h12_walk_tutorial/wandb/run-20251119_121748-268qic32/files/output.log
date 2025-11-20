@@ -1,0 +1,18 @@
+Started to train
+Exact experiment name requested from command line: 2025-11-19_12-17-30
+seq_length: 4
+current training device: cuda:0
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py:261: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = torch.cuda.amp.GradScaler(enabled=self.mixed_precision)
+build mlp: 123
+RunningMeanStd:  (1,)
+RunningMeanStd:  (123,)
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/a2c_continuous.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.mixed_precision):
+fps step: 79606 fps step and policy inference: 74335 fps total: 68380 epoch: 1/1000 frames: 0
+fps step: 149435 fps step and policy inference: 145780 fps total: 137719 epoch: 2/1000 frames: 98304
+fps step: 150417 fps step and policy inference: 146770 fps total: 140312 epoch: 3/1000 frames: 196608
+fps step: 150019 fps step and policy inference: 146374 fps total: 139901 epoch: 4/1000 frames: 294912
+fps step: 149041 fps step and policy inference: 145349 fps total: 138681 epoch: 5/1000 frames: 393216
+fps step: 149771 fps step and policy inference: 145893 fps total: 139079 epoch: 6/1000 frames: 491520
+fps step: 148691 fps step and policy inference: 144843 fps total: 138328 epoch: 7/1000 frames: 589824

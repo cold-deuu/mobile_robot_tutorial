@@ -1,0 +1,17 @@
+{"time":"2025-11-07T20:36:40.475307864+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T20:36:40.773595382+09:00","level":"INFO","msg":"stream: created new stream","id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:40.773637659+09:00","level":"INFO","msg":"handler: started","stream_id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:40.773746604+09:00","level":"INFO","msg":"stream: started","id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:40.773817187+09:00","level":"INFO","msg":"writer: started","stream_id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:40.773819215+09:00","level":"INFO","msg":"sender: started","stream_id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:41.079145698+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-07T20:36:41.250658789+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-11-07T20:36:41.39512746+09:00","level":"INFO","msg":"stream: closing","id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:41.46637046+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":41}
+{"time":"2025-11-07T20:36:51.195384177+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-11-07T20:36:51.195450751+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/h1_flat/2025-11-07_20-36-18/summaries\")","namespace":""}
+{"time":"2025-11-07T20:36:51.195760706+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/h1_flat/2025-11-07_20-36-18/summaries/events.out.tfevents.1762515401.home-MS-7D96","runPath":"logs/rl_games/h1_flat/2025-11-07_20-36-18/summaries/events.out.tfevents.1762515401.home-MS-7D96"}
+{"time":"2025-11-07T20:36:51.885977994+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-07T20:36:52.160549744+09:00","level":"INFO","msg":"handler: closed","stream_id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:52.160594529+09:00","level":"INFO","msg":"sender: closed","stream_id":"ch18bx8c"}
+{"time":"2025-11-07T20:36:52.160598394+09:00","level":"INFO","msg":"stream: closed","id":"ch18bx8c"}

@@ -1,0 +1,260 @@
+{"time":"2025-11-19T13:00:06.495516919+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-19T13:00:06.804626508+09:00","level":"INFO","msg":"stream: created new stream","id":"j9kskdek"}
+{"time":"2025-11-19T13:00:06.804670117+09:00","level":"INFO","msg":"handler: started","stream_id":"j9kskdek"}
+{"time":"2025-11-19T13:00:06.804734346+09:00","level":"INFO","msg":"stream: started","id":"j9kskdek"}
+{"time":"2025-11-19T13:00:06.80481296+09:00","level":"INFO","msg":"writer: started","stream_id":"j9kskdek"}
+{"time":"2025-11-19T13:00:06.804830292+09:00","level":"INFO","msg":"sender: started","stream_id":"j9kskdek"}
+{"time":"2025-11-19T13:00:07.201980866+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-19T13:00:17.325796836+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-11-19T13:00:17.325846615+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/reach_franka/2025-11-19_12-59-47/summaries\")","namespace":""}
+{"time":"2025-11-19T13:00:17.326095822+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/reach_franka/2025-11-19_12-59-47/summaries/events.out.tfevents.1763524807.home-MS-7D96","runPath":"logs/rl_games/reach_franka/2025-11-19_12-59-47/summaries/events.out.tfevents.1763524807.home-MS-7D96"}
+{"time":"2025-11-19T13:00:17.328100414+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":315}
+{"time":"2025-11-19T13:00:17.330860486+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":617}
+{"time":"2025-11-19T13:00:22.330694053+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":981}
+{"time":"2025-11-19T13:00:22.563783196+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":663}
+{"time":"2025-11-19T13:00:27.332871972+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":1691}
+{"time":"2025-11-19T13:00:27.335913925+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":669}
+{"time":"2025-11-19T13:00:32.33544039+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":2410}
+{"time":"2025-11-19T13:00:32.338608604+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":696}
+{"time":"2025-11-19T13:00:37.338092871+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3155}
+{"time":"2025-11-19T13:00:37.564825615+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":699}
+{"time":"2025-11-19T13:00:42.34047848+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3901}
+{"time":"2025-11-19T13:00:42.34060972+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-11-19T13:00:42.340717981+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":3939}
+{"time":"2025-11-19T13:00:42.340773866+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:00:42.341500359+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":4160}
+{"time":"2025-11-19T13:00:42.344175539+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":620}
+{"time":"2025-11-19T13:00:47.344741415+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":4978}
+{"time":"2025-11-19T13:00:47.345305272+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":47}
+{"time":"2025-11-19T13:00:47.346016638+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":5154}
+{"time":"2025-11-19T13:00:47.346114327+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":14}
+{"time":"2025-11-19T13:00:47.346678458+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":5432}
+{"time":"2025-11-19T13:00:47.346965093+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":83}
+{"time":"2025-11-19T13:00:52.347457224+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":5564}
+{"time":"2025-11-19T13:00:52.622349663+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":702}
+{"time":"2025-11-19T13:00:57.350777611+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":6311}
+{"time":"2025-11-19T13:00:57.353316259+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":693}
+{"time":"2025-11-19T13:01:02.353934381+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7095}
+{"time":"2025-11-19T13:01:02.354039854+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:01:02.355072887+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7247}
+{"time":"2025-11-19T13:01:02.357230406+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":503}
+{"time":"2025-11-19T13:01:07.357185845+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":7799}
+{"time":"2025-11-19T13:01:07.540405503+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":699}
+{"time":"2025-11-19T13:01:12.36106399+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":8768}
+{"time":"2025-11-19T13:01:12.363533827+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":656}
+{"time":"2025-11-19T13:01:17.364737891+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":9482}
+{"time":"2025-11-19T13:01:17.367498353+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":679}
+{"time":"2025-11-19T13:01:22.36710815+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":10212}
+{"time":"2025-11-19T13:01:22.601262488+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":879}
+{"time":"2025-11-19T13:01:27.370819581+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":11139}
+{"time":"2025-11-19T13:01:27.37094508+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:01:27.372908235+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":11714}
+{"time":"2025-11-19T13:01:27.373058237+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":30}
+{"time":"2025-11-19T13:01:32.373835583+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":11886}
+{"time":"2025-11-19T13:01:32.377007215+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":692}
+{"time":"2025-11-19T13:01:37.377306951+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":12627}
+{"time":"2025-11-19T13:01:37.557063764+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":701}
+{"time":"2025-11-19T13:01:42.38069269+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":13373}
+{"time":"2025-11-19T13:01:42.384706741+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":876}
+{"time":"2025-11-19T13:01:47.385450806+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":14297}
+{"time":"2025-11-19T13:01:47.388081871+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":695}
+{"time":"2025-11-19T13:01:52.388776278+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":15041}
+{"time":"2025-11-19T13:01:52.624544708+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":680}
+{"time":"2025-11-19T13:01:57.392288794+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":15828}
+{"time":"2025-11-19T13:01:57.393134221+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":79}
+{"time":"2025-11-19T13:01:57.393290103+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":15941}
+{"time":"2025-11-19T13:01:57.395482107+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":698}
+{"time":"2025-11-19T13:02:02.396259119+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":16730}
+{"time":"2025-11-19T13:02:02.396397551+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-11-19T13:02:02.396490158+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":16768}
+{"time":"2025-11-19T13:02:02.399084281+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":608}
+{"time":"2025-11-19T13:02:07.399128646+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":17425}
+{"time":"2025-11-19T13:02:07.669190592+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":891}
+{"time":"2025-11-19T13:02:12.402068866+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":18363}
+{"time":"2025-11-19T13:02:12.405276396+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":693}
+{"time":"2025-11-19T13:02:17.405212371+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":19101}
+{"time":"2025-11-19T13:02:17.408776435+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":678}
+{"time":"2025-11-19T13:02:22.408908908+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":19828}
+{"time":"2025-11-19T13:02:22.584300605+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":693}
+{"time":"2025-11-19T13:02:27.41355474+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":21004}
+{"time":"2025-11-19T13:02:27.41510481+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":434}
+{"time":"2025-11-19T13:02:32.415545686+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":21521}
+{"time":"2025-11-19T13:02:32.418428029+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":651}
+{"time":"2025-11-19T13:02:37.419659438+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":22227}
+{"time":"2025-11-19T13:02:37.590553474+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":686}
+{"time":"2025-11-19T13:02:42.422738577+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":23046}
+{"time":"2025-11-19T13:02:42.426219687+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":784}
+{"time":"2025-11-19T13:02:47.426573098+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":23878}
+{"time":"2025-11-19T13:02:47.426678792+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:02:47.427121136+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":24029}
+{"time":"2025-11-19T13:02:47.427211927+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":13}
+{"time":"2025-11-19T13:02:47.427893379+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":24148}
+{"time":"2025-11-19T13:02:47.429702136+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":413}
+{"time":"2025-11-19T13:02:52.42968837+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":24608}
+{"time":"2025-11-19T13:02:52.561147721+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":869}
+{"time":"2025-11-19T13:02:57.432439434+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":25524}
+{"time":"2025-11-19T13:02:57.43538847+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":690}
+{"time":"2025-11-19T13:03:02.436316456+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":26285}
+{"time":"2025-11-19T13:03:02.439667781+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":840}
+{"time":"2025-11-19T13:03:07.439886304+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":27172}
+{"time":"2025-11-19T13:03:07.624551882+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":692}
+{"time":"2025-11-19T13:03:12.444066456+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":28072}
+{"time":"2025-11-19T13:03:12.445474904+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":526}
+{"time":"2025-11-19T13:03:17.446499643+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":28646}
+{"time":"2025-11-19T13:03:17.44658095+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:03:17.447606845+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":28678}
+{"time":"2025-11-19T13:03:17.450820524+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":837}
+{"time":"2025-11-19T13:03:22.45108659+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":29564}
+{"time":"2025-11-19T13:03:22.617369271+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":681}
+{"time":"2025-11-19T13:03:27.454973138+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":30293}
+{"time":"2025-11-19T13:03:27.4550283+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:03:27.456484739+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":30339}
+{"time":"2025-11-19T13:03:27.459495554+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":820}
+{"time":"2025-11-19T13:03:32.459718567+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":31206}
+{"time":"2025-11-19T13:03:32.460003934+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:03:32.460969751+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":31277}
+{"time":"2025-11-19T13:03:32.462803859+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":619}
+{"time":"2025-11-19T13:03:37.463276577+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":31945}
+{"time":"2025-11-19T13:03:37.58632613+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":861}
+{"time":"2025-11-19T13:03:42.465470197+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":32856}
+{"time":"2025-11-19T13:03:42.468649857+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":690}
+{"time":"2025-11-19T13:03:47.46893239+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":33595}
+{"time":"2025-11-19T13:03:47.471889496+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":687}
+{"time":"2025-11-19T13:03:52.47181401+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":34331}
+{"time":"2025-11-19T13:03:52.618010182+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":873}
+{"time":"2025-11-19T13:03:57.475214624+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":35321}
+{"time":"2025-11-19T13:03:57.475564629+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":12}
+{"time":"2025-11-19T13:03:57.477166588+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":35824}
+{"time":"2025-11-19T13:03:57.477514578+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":105}
+{"time":"2025-11-19T13:04:02.477816376+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":35974}
+{"time":"2025-11-19T13:04:02.47793115+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-11-19T13:04:02.477991441+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":36011}
+{"time":"2025-11-19T13:04:02.480940201+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":653}
+{"time":"2025-11-19T13:04:07.480664094+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":36713}
+{"time":"2025-11-19T13:04:07.615976008+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":885}
+{"time":"2025-11-19T13:04:12.484737121+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":37645}
+{"time":"2025-11-19T13:04:12.487813797+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":693}
+{"time":"2025-11-19T13:04:17.488482728+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38507}
+{"time":"2025-11-19T13:04:17.490329251+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":556}
+{"time":"2025-11-19T13:04:22.490426033+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":39112}
+{"time":"2025-11-19T13:04:22.603742798+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":867}
+{"time":"2025-11-19T13:04:27.494915346+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":40331}
+{"time":"2025-11-19T13:04:27.497463225+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":382}
+{"time":"2025-11-19T13:04:32.497447472+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":40761}
+{"time":"2025-11-19T13:04:32.497529336+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:04:32.498024846+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":40998}
+{"time":"2025-11-19T13:04:32.500956197+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":629}
+{"time":"2025-11-19T13:04:37.501595246+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":41676}
+{"time":"2025-11-19T13:04:37.579413848+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":690}
+{"time":"2025-11-19T13:04:42.504634209+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":42414}
+{"time":"2025-11-19T13:04:42.507992623+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":866}
+{"time":"2025-11-19T13:04:47.508555719+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":43325}
+{"time":"2025-11-19T13:04:47.508718669+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-11-19T13:04:47.509443286+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":43404}
+{"time":"2025-11-19T13:04:47.511074799+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":425}
+{"time":"2025-11-19T13:04:52.511290594+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":43878}
+{"time":"2025-11-19T13:04:52.605585836+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":869}
+{"time":"2025-11-19T13:04:57.516291409+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":45175}
+{"time":"2025-11-19T13:04:57.517793279+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":489}
+{"time":"2025-11-19T13:05:02.519291642+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":45910}
+{"time":"2025-11-19T13:05:02.521105229+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":482}
+{"time":"2025-11-19T13:05:07.522261704+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":46441}
+{"time":"2025-11-19T13:05:07.629946251+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":693}
+{"time":"2025-11-19T13:05:12.525520815+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":47299}
+{"time":"2025-11-19T13:05:12.52820205+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":569}
+{"time":"2025-11-19T13:05:17.52793451+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":47916}
+{"time":"2025-11-19T13:05:17.531645806+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":872}
+{"time":"2025-11-19T13:05:22.531702389+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":48837}
+{"time":"2025-11-19T13:05:22.593787513+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":678}
+{"time":"2025-11-19T13:05:27.536397257+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":50000}
+{"time":"2025-11-19T13:05:27.537785439+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":429}
+{"time":"2025-11-19T13:05:32.538207959+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":50509}
+{"time":"2025-11-19T13:05:32.541111129+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":654}
+{"time":"2025-11-19T13:05:37.540936527+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":51212}
+{"time":"2025-11-19T13:05:37.633065359+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":867}
+{"time":"2025-11-19T13:05:42.545258084+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":52143}
+{"time":"2025-11-19T13:05:42.548175968+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":673}
+{"time":"2025-11-19T13:05:47.548087852+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":52861}
+{"time":"2025-11-19T13:05:47.548239989+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-11-19T13:05:47.54880164+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":52966}
+{"time":"2025-11-19T13:05:47.551197128+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":585}
+{"time":"2025-11-19T13:05:52.551348918+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":53600}
+{"time":"2025-11-19T13:05:52.675909283+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":681}
+{"time":"2025-11-19T13:05:57.554821677+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":54338}
+{"time":"2025-11-19T13:05:57.55506321+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-11-19T13:05:57.555349597+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":54413}
+{"time":"2025-11-19T13:05:57.55842736+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":782}
+{"time":"2025-11-19T13:06:02.559129135+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":55515}
+{"time":"2025-11-19T13:06:02.55921168+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:06:02.559249821+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":55550}
+{"time":"2025-11-19T13:06:02.561087439+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":380}
+{"time":"2025-11-19T13:06:07.560966119+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":55977}
+{"time":"2025-11-19T13:06:07.604436922+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":665}
+{"time":"2025-11-19T13:06:12.562994556+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":56691}
+{"time":"2025-11-19T13:06:12.563115274+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-11-19T13:06:12.564094604+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":56944}
+{"time":"2025-11-19T13:06:12.566809015+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":614}
+{"time":"2025-11-19T13:06:17.567034453+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":57606}
+{"time":"2025-11-19T13:06:17.5702138+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":686}
+{"time":"2025-11-19T13:06:22.5699602+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":58339}
+{"time":"2025-11-19T13:06:22.639518199+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":686}
+{"time":"2025-11-19T13:06:27.573340117+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":59072}
+{"time":"2025-11-19T13:06:27.577108348+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":870}
+{"time":"2025-11-19T13:06:32.576696832+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":59989}
+{"time":"2025-11-19T13:06:32.576807533+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}
+{"time":"2025-11-19T13:06:32.577074896+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":60131}
+{"time":"2025-11-19T13:06:32.579858685+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":542}
+{"time":"2025-11-19T13:06:37.579681554+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":60720}
+{"time":"2025-11-19T13:06:37.660664435+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":692}
+{"time":"2025-11-19T13:06:42.583621741+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":61790}
+{"time":"2025-11-19T13:06:42.585465221+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":534}
+{"time":"2025-11-19T13:06:47.585821291+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":62370}
+{"time":"2025-11-19T13:06:47.585950894+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:06:47.586071114+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":62437}
+{"time":"2025-11-19T13:06:47.588401302+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":436}
+{"time":"2025-11-19T13:06:52.588228649+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":62922}
+{"time":"2025-11-19T13:06:52.719397163+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":867}
+{"time":"2025-11-19T13:06:57.591885378+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":63830}
+{"time":"2025-11-19T13:06:57.591998205+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-11-19T13:06:57.593498569+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":64095}
+{"time":"2025-11-19T13:06:57.59395714+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":62}
+{"time":"2025-11-19T13:07:02.593668921+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":64200}
+{"time":"2025-11-19T13:07:02.595343688+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":510}
+{"time":"2025-11-19T13:07:07.595698996+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":64755}
+{"time":"2025-11-19T13:07:07.6173791+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":681}
+{"time":"2025-11-19T13:07:12.59811967+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":65537}
+{"time":"2025-11-19T13:07:12.598211056+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":8}
+{"time":"2025-11-19T13:07:12.598506952+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":65689}
+{"time":"2025-11-19T13:07:12.598576662+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":7}
+{"time":"2025-11-19T13:07:12.599248399+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":65831}
+{"time":"2025-11-19T13:07:12.600245235+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":158}
+{"time":"2025-11-19T13:07:17.600150124+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":66031}
+{"time":"2025-11-19T13:07:17.601212446+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":66063}
+{"time":"2025-11-19T13:07:17.600252519+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-11-19T13:07:17.601301018+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":3}
+{"time":"2025-11-19T13:07:17.601336716+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":66101}
+{"time":"2025-11-19T13:07:17.602098479+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":256}
+{"time":"2025-11-19T13:07:22.602511353+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":66402}
+{"time":"2025-11-19T13:07:22.703189708+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":510}
+{"time":"2025-11-19T13:07:27.616443307+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":66955}
+{"time":"2025-11-19T13:07:27.619844497+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":684}
+{"time":"2025-11-19T13:07:32.619579152+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":67726}
+{"time":"2025-11-19T13:07:32.622146826+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":466}
+{"time":"2025-11-19T13:07:37.621713618+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":68235}
+{"time":"2025-11-19T13:07:37.714366384+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":509}
+{"time":"2025-11-19T13:07:42.624538154+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":69046}
+{"time":"2025-11-19T13:07:42.625278923+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":248}
+{"time":"2025-11-19T13:07:47.62664588+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":69372}
+{"time":"2025-11-19T13:07:47.628624493+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":469}
+{"time":"2025-11-19T13:07:52.628844557+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":69888}
+{"time":"2025-11-19T13:07:52.647139491+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":512}
+{"time":"2025-11-19T13:07:57.631817379+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":70446}
+{"time":"2025-11-19T13:07:57.635492979+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":872}
+{"time":"2025-11-19T13:08:02.635015531+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":71365}
+{"time":"2025-11-19T13:08:02.637923009+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":678}
+{"time":"2025-11-19T13:08:07.638318935+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":72092}
+{"time":"2025-11-19T13:08:07.645688174+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":924}
+{"time":"2025-11-19T13:08:12.641490521+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":73064}
+{"time":"2025-11-19T13:08:12.64420461+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":692}
+{"time":"2025-11-19T13:08:17.645570353+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":74034}
+{"time":"2025-11-19T13:08:17.647699511+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":447}

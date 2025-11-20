@@ -1,0 +1,14 @@
+{"time":"2025-11-07T11:35:07.83679407+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T11:35:08.135492223+09:00","level":"INFO","msg":"stream: created new stream","id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:08.135560455+09:00","level":"INFO","msg":"handler: started","stream_id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:08.13560151+09:00","level":"INFO","msg":"stream: started","id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:08.13566533+09:00","level":"INFO","msg":"writer: started","stream_id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:08.135668229+09:00","level":"INFO","msg":"sender: started","stream_id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:08.52670679+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-07T11:35:08.640550235+09:00","level":"INFO","msg":"stream: closing","id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:08.64062856+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-11-07T11:35:08.910116466+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":7}
+{"time":"2025-11-07T11:35:09.896057677+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-07T11:35:10.117076019+09:00","level":"INFO","msg":"handler: closed","stream_id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:10.117109993+09:00","level":"INFO","msg":"sender: closed","stream_id":"n4j17vnw"}
+{"time":"2025-11-07T11:35:10.117113017+09:00","level":"INFO","msg":"stream: closed","id":"n4j17vnw"}

@@ -1,0 +1,36 @@
+Started to train
+Exact experiment name requested from command line: 2025-11-07_11-35-38
+Error executing job with overrides: []
+Traceback (most recent call last):
+  File "/home/home/git/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/utils/hydra.py", line 101, in hydra_main
+    func(env_cfg, agent_cfg, *args, **kwargs)
+  File "/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/train.py", line 253, in main
+    runner.run({"train": True, "play": False, "sigma": train_sigma})
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 178, in run
+    self.run_train(args)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 146, in run_train
+    agent = self.algo_factory.create(self.algo_name, base_name='run', params=self.params)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/object_factory.py", line 40, in create
+    return builder(**kwargs)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 57, in <lambda>
+    self.algo_factory.register_builder('a2c_continuous', lambda **kwargs : a2c_continuous.A2CAgent(**kwargs))
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/a2c_continuous.py", line 27, in __init__
+    a2c_common.ContinuousA2CBase.__init__(self, base_name, params)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 1168, in __init__
+    A2CBase.__init__(self, base_name, params)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 86, in __init__
+    self.load_networks(params)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py", line 351, in load_networks
+    self.config['network'] = builder.load(params)
+                             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/model_builder.py", line 59, in load
+    model = self.model_factory.create(model_name, network=network)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/object_factory.py", line 39, in create
+    raise ValueError(name)
+ValueError: a2c_separate
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

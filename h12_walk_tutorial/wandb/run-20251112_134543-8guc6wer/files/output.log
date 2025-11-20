@@ -1,0 +1,317 @@
+Started to train
+Exact experiment name requested from command line: 2025-11-12_13-45-22
+seq_length: 4
+current training device: cuda:0
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py:261: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = torch.cuda.amp.GradScaler(enabled=self.mixed_precision)
+build mlp: 128
+RunningMeanStd:  (1,)
+RunningMeanStd:  (128,)
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `reset()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `reset()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:227: UserWarning: [33mWARN: Expects `terminated` signal to be a boolean, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:231: UserWarning: [33mWARN: Expects `truncated` signal to be a boolean, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `step()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `step()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:245: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/a2c_continuous.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.mixed_precision):
+fps step: 50824 fps step and policy inference: 49251 fps total: 45973 epoch: 1/10000 frames: 0
+fps step: 62675 fps step and policy inference: 61715 fps total: 58901 epoch: 2/10000 frames: 131072
+fps step: 61722 fps step and policy inference: 60762 fps total: 58074 epoch: 3/10000 frames: 262144
+fps step: 61473 fps step and policy inference: 60529 fps total: 57747 epoch: 4/10000 frames: 393216
+fps step: 60322 fps step and policy inference: 59432 fps total: 56727 epoch: 5/10000 frames: 524288
+fps step: 62798 fps step and policy inference: 61842 fps total: 58845 epoch: 6/10000 frames: 655360
+fps step: 61712 fps step and policy inference: 60775 fps total: 57909 epoch: 7/10000 frames: 786432
+fps step: 62894 fps step and policy inference: 61899 fps total: 58974 epoch: 8/10000 frames: 917504
+fps step: 62977 fps step and policy inference: 62012 fps total: 59272 epoch: 9/10000 frames: 1048576
+fps step: 62734 fps step and policy inference: 61757 fps total: 58836 epoch: 10/10000 frames: 1179648
+fps step: 62677 fps step and policy inference: 61702 fps total: 58959 epoch: 11/10000 frames: 1310720
+fps step: 61654 fps step and policy inference: 60733 fps total: 57789 epoch: 12/10000 frames: 1441792
+fps step: 62035 fps step and policy inference: 61076 fps total: 58380 epoch: 13/10000 frames: 1572864
+fps step: 64014 fps step and policy inference: 62988 fps total: 60002 epoch: 14/10000 frames: 1703936
+fps step: 64798 fps step and policy inference: 63776 fps total: 60653 epoch: 15/10000 frames: 1835008
+fps step: 65857 fps step and policy inference: 64794 fps total: 61808 epoch: 16/10000 frames: 1966080
+fps step: 65458 fps step and policy inference: 64288 fps total: 60757 epoch: 17/10000 frames: 2097152
+fps step: 62908 fps step and policy inference: 61864 fps total: 58936 epoch: 18/10000 frames: 2228224
+fps step: 66520 fps step and policy inference: 65427 fps total: 62169 epoch: 19/10000 frames: 2359296
+fps step: 68171 fps step and policy inference: 67030 fps total: 61320 epoch: 20/10000 frames: 2490368
+fps step: 63776 fps step and policy inference: 62509 fps total: 59184 epoch: 21/10000 frames: 2621440
+fps step: 69156 fps step and policy inference: 67831 fps total: 64070 epoch: 22/10000 frames: 2752512
+fps step: 68211 fps step and policy inference: 66999 fps total: 63645 epoch: 23/10000 frames: 2883584
+fps step: 48043 fps step and policy inference: 47039 fps total: 44802 epoch: 24/10000 frames: 3014656
+fps step: 50531 fps step and policy inference: 49511 fps total: 47616 epoch: 25/10000 frames: 3145728
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_25_rew_-4.6738706.pth'
+fps step: 48311 fps step and policy inference: 47375 fps total: 45384 epoch: 26/10000 frames: 3276800
+fps step: 50038 fps step and policy inference: 48949 fps total: 46702 epoch: 27/10000 frames: 3407872
+fps step: 50399 fps step and policy inference: 49341 fps total: 46628 epoch: 28/10000 frames: 3538944
+fps step: 50345 fps step and policy inference: 49270 fps total: 47006 epoch: 29/10000 frames: 3670016
+fps step: 50153 fps step and policy inference: 49038 fps total: 46711 epoch: 30/10000 frames: 3801088
+fps step: 49432 fps step and policy inference: 48355 fps total: 46183 epoch: 31/10000 frames: 3932160
+fps step: 49694 fps step and policy inference: 48533 fps total: 46314 epoch: 32/10000 frames: 4063232
+fps step: 69143 fps step and policy inference: 67879 fps total: 64337 epoch: 33/10000 frames: 4194304
+fps step: 75716 fps step and policy inference: 74298 fps total: 69618 epoch: 34/10000 frames: 4325376
+fps step: 75209 fps step and policy inference: 73816 fps total: 69555 epoch: 35/10000 frames: 4456448
+fps step: 75799 fps step and policy inference: 74362 fps total: 70470 epoch: 36/10000 frames: 4587520
+fps step: 75183 fps step and policy inference: 73815 fps total: 69835 epoch: 37/10000 frames: 4718592
+fps step: 75654 fps step and policy inference: 74198 fps total: 70031 epoch: 38/10000 frames: 4849664
+fps step: 74326 fps step and policy inference: 72969 fps total: 69173 epoch: 39/10000 frames: 4980736
+fps step: 77177 fps step and policy inference: 75712 fps total: 71484 epoch: 40/10000 frames: 5111808
+fps step: 76766 fps step and policy inference: 75342 fps total: 71089 epoch: 41/10000 frames: 5242880
+fps step: 76432 fps step and policy inference: 75012 fps total: 70791 epoch: 42/10000 frames: 5373952
+fps step: 75460 fps step and policy inference: 74072 fps total: 70162 epoch: 43/10000 frames: 5505024
+fps step: 76715 fps step and policy inference: 75271 fps total: 71042 epoch: 44/10000 frames: 5636096
+fps step: 74795 fps step and policy inference: 73420 fps total: 69110 epoch: 45/10000 frames: 5767168
+fps step: 75594 fps step and policy inference: 74197 fps total: 70053 epoch: 46/10000 frames: 5898240
+fps step: 76909 fps step and policy inference: 75449 fps total: 71411 epoch: 47/10000 frames: 6029312
+fps step: 76554 fps step and policy inference: 75133 fps total: 70909 epoch: 48/10000 frames: 6160384
+fps step: 76293 fps step and policy inference: 74834 fps total: 70352 epoch: 49/10000 frames: 6291456
+fps step: 78840 fps step and policy inference: 77297 fps total: 72889 epoch: 50/10000 frames: 6422528
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_50_rew_-3.6183739.pth'
+saving next best rewards:  [-3.6183739]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 77906 fps step and policy inference: 76445 fps total: 72207 epoch: 51/10000 frames: 6553600
+saving next best rewards:  [-3.0634298]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78311 fps step and policy inference: 76842 fps total: 72443 epoch: 52/10000 frames: 6684672
+fps step: 78020 fps step and policy inference: 76524 fps total: 72045 epoch: 53/10000 frames: 6815744
+saving next best rewards:  [-2.944718]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 79610 fps step and policy inference: 78094 fps total: 73526 epoch: 54/10000 frames: 6946816
+saving next best rewards:  [-2.9151409]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78443 fps step and policy inference: 76907 fps total: 72661 epoch: 55/10000 frames: 7077888
+saving next best rewards:  [-2.8288033]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 79046 fps step and policy inference: 77519 fps total: 73125 epoch: 56/10000 frames: 7208960
+fps step: 78307 fps step and policy inference: 76818 fps total: 72313 epoch: 57/10000 frames: 7340032
+fps step: 78308 fps step and policy inference: 76817 fps total: 72614 epoch: 58/10000 frames: 7471104
+saving next best rewards:  [-2.7929225]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78395 fps step and policy inference: 76892 fps total: 72703 epoch: 59/10000 frames: 7602176
+saving next best rewards:  [-2.7579749]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 75072 fps step and policy inference: 73682 fps total: 69617 epoch: 60/10000 frames: 7733248
+fps step: 77947 fps step and policy inference: 76428 fps total: 71965 epoch: 61/10000 frames: 7864320
+saving next best rewards:  [-2.744158]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78888 fps step and policy inference: 77367 fps total: 73056 epoch: 62/10000 frames: 7995392
+saving next best rewards:  [-2.679749]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78927 fps step and policy inference: 77378 fps total: 72897 epoch: 63/10000 frames: 8126464
+fps step: 79021 fps step and policy inference: 77488 fps total: 73186 epoch: 64/10000 frames: 8257536
+saving next best rewards:  [-2.6488402]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78388 fps step and policy inference: 76900 fps total: 72221 epoch: 65/10000 frames: 8388608
+fps step: 78655 fps step and policy inference: 77116 fps total: 72870 epoch: 66/10000 frames: 8519680
+fps step: 79509 fps step and policy inference: 77963 fps total: 73663 epoch: 67/10000 frames: 8650752
+saving next best rewards:  [-2.6338882]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78851 fps step and policy inference: 77350 fps total: 72882 epoch: 68/10000 frames: 8781824
+saving next best rewards:  [-2.5922635]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78403 fps step and policy inference: 76882 fps total: 72392 epoch: 69/10000 frames: 8912896
+saving next best rewards:  [-2.583177]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 76133 fps step and policy inference: 74714 fps total: 70593 epoch: 70/10000 frames: 9043968
+saving next best rewards:  [-2.4447932]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 77332 fps step and policy inference: 75803 fps total: 71370 epoch: 71/10000 frames: 9175040
+fps step: 75953 fps step and policy inference: 74468 fps total: 70405 epoch: 72/10000 frames: 9306112
+saving next best rewards:  [-2.4345415]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 79664 fps step and policy inference: 78107 fps total: 73702 epoch: 73/10000 frames: 9437184
+fps step: 77471 fps step and policy inference: 75986 fps total: 71020 epoch: 74/10000 frames: 9568256
+fps step: 74098 fps step and policy inference: 72680 fps total: 68364 epoch: 75/10000 frames: 9699328
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_75_rew_-2.4100027.pth'
+saving next best rewards:  [-2.4100027]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 76073 fps step and policy inference: 74613 fps total: 70522 epoch: 76/10000 frames: 9830400
+saving next best rewards:  [-2.3938036]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 74786 fps step and policy inference: 73397 fps total: 69245 epoch: 77/10000 frames: 9961472
+saving next best rewards:  [-2.3384345]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 74699 fps step and policy inference: 73312 fps total: 69207 epoch: 78/10000 frames: 10092544
+saving next best rewards:  [-2.2654989]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 76575 fps step and policy inference: 75158 fps total: 71015 epoch: 79/10000 frames: 10223616
+saving next best rewards:  [-2.2187002]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 77225 fps step and policy inference: 75773 fps total: 71530 epoch: 80/10000 frames: 10354688
+saving next best rewards:  [-2.1968832]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 77273 fps step and policy inference: 75789 fps total: 71592 epoch: 81/10000 frames: 10485760
+fps step: 79498 fps step and policy inference: 77949 fps total: 73446 epoch: 82/10000 frames: 10616832
+fps step: 79536 fps step and policy inference: 77984 fps total: 73348 epoch: 83/10000 frames: 10747904
+fps step: 78928 fps step and policy inference: 77411 fps total: 73170 epoch: 84/10000 frames: 10878976
+saving next best rewards:  [-2.1655436]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 79085 fps step and policy inference: 77558 fps total: 73121 epoch: 85/10000 frames: 11010048
+saving next best rewards:  [-2.1184657]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78610 fps step and policy inference: 77124 fps total: 72738 epoch: 86/10000 frames: 11141120
+saving next best rewards:  [-2.1090877]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 75716 fps step and policy inference: 74290 fps total: 70043 epoch: 87/10000 frames: 11272192
+fps step: 76487 fps step and policy inference: 75033 fps total: 70631 epoch: 88/10000 frames: 11403264
+saving next best rewards:  [-2.0426908]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 74098 fps step and policy inference: 72720 fps total: 68944 epoch: 89/10000 frames: 11534336
+fps step: 75287 fps step and policy inference: 73899 fps total: 69480 epoch: 90/10000 frames: 11665408
+saving next best rewards:  [-1.979051]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 76907 fps step and policy inference: 75448 fps total: 70877 epoch: 91/10000 frames: 11796480
+saving next best rewards:  [-1.9700865]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78004 fps step and policy inference: 76534 fps total: 72359 epoch: 92/10000 frames: 11927552
+saving next best rewards:  [-1.8719856]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 76458 fps step and policy inference: 75025 fps total: 70777 epoch: 93/10000 frames: 12058624
+fps step: 74116 fps step and policy inference: 72711 fps total: 68658 epoch: 94/10000 frames: 12189696
+fps step: 78206 fps step and policy inference: 76660 fps total: 72483 epoch: 95/10000 frames: 12320768
+fps step: 76080 fps step and policy inference: 74595 fps total: 70599 epoch: 96/10000 frames: 12451840
+fps step: 76919 fps step and policy inference: 75388 fps total: 70594 epoch: 97/10000 frames: 12582912
+saving next best rewards:  [-1.8287234]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 76669 fps step and policy inference: 75211 fps total: 70857 epoch: 98/10000 frames: 12713984
+saving next best rewards:  [-1.8172725]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78063 fps step and policy inference: 76551 fps total: 72364 epoch: 99/10000 frames: 12845056
+fps step: 79330 fps step and policy inference: 77771 fps total: 73453 epoch: 100/10000 frames: 12976128
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_100_rew_-1.866428.pth'
+fps step: 79203 fps step and policy inference: 77672 fps total: 73400 epoch: 101/10000 frames: 13107200
+saving next best rewards:  [-1.7533472]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 78918 fps step and policy inference: 77408 fps total: 73000 epoch: 102/10000 frames: 13238272
+saving next best rewards:  [-1.6693565]
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/h1_flat.pth'
+fps step: 79450 fps step and policy inference: 77888 fps total: 73336 epoch: 103/10000 frames: 13369344
+fps step: 76483 fps step and policy inference: 75041 fps total: 70785 epoch: 104/10000 frames: 13500416
+fps step: 79257 fps step and policy inference: 77717 fps total: 73513 epoch: 105/10000 frames: 13631488
+fps step: 80501 fps step and policy inference: 78935 fps total: 74408 epoch: 106/10000 frames: 13762560
+fps step: 79266 fps step and policy inference: 77732 fps total: 73285 epoch: 107/10000 frames: 13893632
+fps step: 74886 fps step and policy inference: 73490 fps total: 69445 epoch: 108/10000 frames: 14024704
+fps step: 76321 fps step and policy inference: 74885 fps total: 70604 epoch: 109/10000 frames: 14155776
+fps step: 79448 fps step and policy inference: 77906 fps total: 73051 epoch: 110/10000 frames: 14286848
+fps step: 79956 fps step and policy inference: 78395 fps total: 74053 epoch: 111/10000 frames: 14417920
+fps step: 80983 fps step and policy inference: 79390 fps total: 74679 epoch: 112/10000 frames: 14548992
+fps step: 80775 fps step and policy inference: 79183 fps total: 74721 epoch: 113/10000 frames: 14680064
+fps step: 79736 fps step and policy inference: 78168 fps total: 73823 epoch: 114/10000 frames: 14811136
+fps step: 78267 fps step and policy inference: 76770 fps total: 72391 epoch: 115/10000 frames: 14942208
+fps step: 79479 fps step and policy inference: 77918 fps total: 73308 epoch: 116/10000 frames: 15073280
+fps step: 80376 fps step and policy inference: 78801 fps total: 74087 epoch: 117/10000 frames: 15204352
+fps step: 79678 fps step and policy inference: 78130 fps total: 73421 epoch: 118/10000 frames: 15335424
+fps step: 79998 fps step and policy inference: 78386 fps total: 73886 epoch: 119/10000 frames: 15466496
+fps step: 79715 fps step and policy inference: 78153 fps total: 73761 epoch: 120/10000 frames: 15597568
+fps step: 78856 fps step and policy inference: 77311 fps total: 72963 epoch: 121/10000 frames: 15728640
+fps step: 76881 fps step and policy inference: 75405 fps total: 71228 epoch: 122/10000 frames: 15859712
+fps step: 76968 fps step and policy inference: 75468 fps total: 71304 epoch: 123/10000 frames: 15990784
+fps step: 76892 fps step and policy inference: 75349 fps total: 71125 epoch: 124/10000 frames: 16121856
+fps step: 75517 fps step and policy inference: 74028 fps total: 69916 epoch: 125/10000 frames: 16252928
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_125_rew_-1.7764404.pth'
+fps step: 74639 fps step and policy inference: 73259 fps total: 69021 epoch: 126/10000 frames: 16384000
+fps step: 70960 fps step and policy inference: 69686 fps total: 65918 epoch: 127/10000 frames: 16515072
+fps step: 73746 fps step and policy inference: 72341 fps total: 68346 epoch: 128/10000 frames: 16646144
+fps step: 72547 fps step and policy inference: 71225 fps total: 67423 epoch: 129/10000 frames: 16777216
+fps step: 72099 fps step and policy inference: 70807 fps total: 66997 epoch: 130/10000 frames: 16908288
+fps step: 72812 fps step and policy inference: 71459 fps total: 67322 epoch: 131/10000 frames: 17039360
+fps step: 75405 fps step and policy inference: 73948 fps total: 70008 epoch: 132/10000 frames: 17170432
+fps step: 75237 fps step and policy inference: 73799 fps total: 69781 epoch: 133/10000 frames: 17301504
+fps step: 76346 fps step and policy inference: 74863 fps total: 70522 epoch: 134/10000 frames: 17432576
+fps step: 73496 fps step and policy inference: 72156 fps total: 68405 epoch: 135/10000 frames: 17563648
+fps step: 69848 fps step and policy inference: 68624 fps total: 65165 epoch: 136/10000 frames: 17694720
+fps step: 72436 fps step and policy inference: 71090 fps total: 67394 epoch: 137/10000 frames: 17825792
+fps step: 71260 fps step and policy inference: 69982 fps total: 65764 epoch: 138/10000 frames: 17956864
+fps step: 73594 fps step and policy inference: 72232 fps total: 68216 epoch: 139/10000 frames: 18087936
+fps step: 72427 fps step and policy inference: 71137 fps total: 67203 epoch: 140/10000 frames: 18219008
+fps step: 73525 fps step and policy inference: 72175 fps total: 68393 epoch: 141/10000 frames: 18350080
+fps step: 72939 fps step and policy inference: 71626 fps total: 67668 epoch: 142/10000 frames: 18481152
+fps step: 71357 fps step and policy inference: 70122 fps total: 66430 epoch: 143/10000 frames: 18612224
+fps step: 73906 fps step and policy inference: 72076 fps total: 68326 epoch: 144/10000 frames: 18743296
+fps step: 71125 fps step and policy inference: 69901 fps total: 66370 epoch: 145/10000 frames: 18874368
+fps step: 72836 fps step and policy inference: 71529 fps total: 67560 epoch: 146/10000 frames: 19005440
+fps step: 72640 fps step and policy inference: 71335 fps total: 67491 epoch: 147/10000 frames: 19136512
+fps step: 70641 fps step and policy inference: 69440 fps total: 65704 epoch: 148/10000 frames: 19267584
+fps step: 70472 fps step and policy inference: 69260 fps total: 65580 epoch: 149/10000 frames: 19398656
+fps step: 72750 fps step and policy inference: 71471 fps total: 67876 epoch: 150/10000 frames: 19529728
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_150_rew_-5.3131375.pth'
+fps step: 72425 fps step and policy inference: 71160 fps total: 67211 epoch: 151/10000 frames: 19660800
+fps step: 69578 fps step and policy inference: 68416 fps total: 64946 epoch: 152/10000 frames: 19791872
+fps step: 70817 fps step and policy inference: 69585 fps total: 66132 epoch: 153/10000 frames: 19922944
+fps step: 70525 fps step and policy inference: 69333 fps total: 65923 epoch: 154/10000 frames: 20054016
+fps step: 71703 fps step and policy inference: 70453 fps total: 66665 epoch: 155/10000 frames: 20185088
+fps step: 71076 fps step and policy inference: 69837 fps total: 66107 epoch: 156/10000 frames: 20316160
+fps step: 69771 fps step and policy inference: 68582 fps total: 65177 epoch: 157/10000 frames: 20447232
+fps step: 69509 fps step and policy inference: 68343 fps total: 64980 epoch: 158/10000 frames: 20578304
+fps step: 68565 fps step and policy inference: 67398 fps total: 64078 epoch: 159/10000 frames: 20709376
+fps step: 69031 fps step and policy inference: 67862 fps total: 64465 epoch: 160/10000 frames: 20840448
+fps step: 67615 fps step and policy inference: 66516 fps total: 63075 epoch: 161/10000 frames: 20971520
+fps step: 65180 fps step and policy inference: 64106 fps total: 61134 epoch: 162/10000 frames: 21102592
+fps step: 65555 fps step and policy inference: 64501 fps total: 61436 epoch: 163/10000 frames: 21233664
+fps step: 65874 fps step and policy inference: 64818 fps total: 61680 epoch: 164/10000 frames: 21364736
+fps step: 64473 fps step and policy inference: 63463 fps total: 60310 epoch: 165/10000 frames: 21495808
+fps step: 63653 fps step and policy inference: 62654 fps total: 59708 epoch: 166/10000 frames: 21626880
+fps step: 63823 fps step and policy inference: 62808 fps total: 59764 epoch: 167/10000 frames: 21757952
+fps step: 63908 fps step and policy inference: 62892 fps total: 59820 epoch: 168/10000 frames: 21889024
+fps step: 63386 fps step and policy inference: 62391 fps total: 59569 epoch: 169/10000 frames: 22020096
+fps step: 63311 fps step and policy inference: 62338 fps total: 59465 epoch: 170/10000 frames: 22151168
+fps step: 63105 fps step and policy inference: 62118 fps total: 59268 epoch: 171/10000 frames: 22282240
+fps step: 61987 fps step and policy inference: 61003 fps total: 58075 epoch: 172/10000 frames: 22413312
+fps step: 62460 fps step and policy inference: 61497 fps total: 58693 epoch: 173/10000 frames: 22544384
+fps step: 64608 fps step and policy inference: 63571 fps total: 60604 epoch: 174/10000 frames: 22675456
+fps step: 62108 fps step and policy inference: 61168 fps total: 58450 epoch: 175/10000 frames: 22806528
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_175_rew_-25.547611.pth'
+fps step: 62883 fps step and policy inference: 61909 fps total: 58954 epoch: 176/10000 frames: 22937600
+fps step: 63506 fps step and policy inference: 62515 fps total: 59567 epoch: 177/10000 frames: 23068672
+fps step: 62530 fps step and policy inference: 61574 fps total: 58664 epoch: 178/10000 frames: 23199744
+fps step: 63162 fps step and policy inference: 62197 fps total: 59426 epoch: 179/10000 frames: 23330816
+fps step: 61198 fps step and policy inference: 60199 fps total: 57573 epoch: 180/10000 frames: 23461888
+fps step: 61617 fps step and policy inference: 60659 fps total: 57951 epoch: 181/10000 frames: 23592960
+fps step: 62333 fps step and policy inference: 61328 fps total: 58581 epoch: 182/10000 frames: 23724032
+fps step: 58098 fps step and policy inference: 57236 fps total: 54683 epoch: 183/10000 frames: 23855104
+fps step: 59762 fps step and policy inference: 58870 fps total: 56028 epoch: 184/10000 frames: 23986176
+fps step: 58232 fps step and policy inference: 57359 fps total: 54681 epoch: 185/10000 frames: 24117248
+fps step: 58809 fps step and policy inference: 57942 fps total: 55480 epoch: 186/10000 frames: 24248320
+fps step: 61191 fps step and policy inference: 60265 fps total: 57472 epoch: 187/10000 frames: 24379392
+fps step: 62688 fps step and policy inference: 61744 fps total: 58890 epoch: 188/10000 frames: 24510464
+fps step: 62488 fps step and policy inference: 61513 fps total: 58826 epoch: 189/10000 frames: 24641536
+fps step: 62213 fps step and policy inference: 61269 fps total: 58406 epoch: 190/10000 frames: 24772608
+fps step: 62074 fps step and policy inference: 61131 fps total: 58384 epoch: 191/10000 frames: 24903680
+fps step: 61867 fps step and policy inference: 60933 fps total: 58263 epoch: 192/10000 frames: 25034752
+fps step: 62251 fps step and policy inference: 61289 fps total: 58368 epoch: 193/10000 frames: 25165824
+fps step: 61419 fps step and policy inference: 60494 fps total: 57700 epoch: 194/10000 frames: 25296896
+fps step: 61658 fps step and policy inference: 60739 fps total: 58118 epoch: 195/10000 frames: 25427968
+fps step: 61686 fps step and policy inference: 60759 fps total: 58085 epoch: 196/10000 frames: 25559040
+fps step: 61550 fps step and policy inference: 60614 fps total: 57989 epoch: 197/10000 frames: 25690112
+fps step: 61319 fps step and policy inference: 60403 fps total: 57671 epoch: 198/10000 frames: 25821184
+fps step: 61766 fps step and policy inference: 60814 fps total: 58083 epoch: 199/10000 frames: 25952256
+fps step: 61092 fps step and policy inference: 60173 fps total: 57199 epoch: 200/10000 frames: 26083328
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-12_13-45-22/nn/last_h1_flat_ep_200_rew_-33.275185.pth'
+fps step: 61746 fps step and policy inference: 60815 fps total: 58148 epoch: 201/10000 frames: 26214400
+fps step: 61358 fps step and policy inference: 60444 fps total: 57794 epoch: 202/10000 frames: 26345472
+fps step: 61969 fps step and policy inference: 61036 fps total: 58355 epoch: 203/10000 frames: 26476544
+fps step: 62022 fps step and policy inference: 61095 fps total: 58449 epoch: 204/10000 frames: 26607616
+fps step: 61440 fps step and policy inference: 60531 fps total: 57578 epoch: 205/10000 frames: 26738688
+fps step: 61701 fps step and policy inference: 60767 fps total: 57931 epoch: 206/10000 frames: 26869760
+fps step: 62076 fps step and policy inference: 61136 fps total: 58467 epoch: 207/10000 frames: 27000832
+fps step: 61373 fps step and policy inference: 60457 fps total: 57858 epoch: 208/10000 frames: 27131904
+fps step: 62030 fps step and policy inference: 61087 fps total: 58416 epoch: 209/10000 frames: 27262976
+fps step: 61003 fps step and policy inference: 60092 fps total: 57170 epoch: 210/10000 frames: 27394048
+fps step: 61220 fps step and policy inference: 60306 fps total: 57467 epoch: 211/10000 frames: 27525120
+fps step: 60734 fps step and policy inference: 59840 fps total: 57007 epoch: 212/10000 frames: 27656192
+fps step: 61657 fps step and policy inference: 60722 fps total: 58031 epoch: 213/10000 frames: 27787264
+fps step: 61740 fps step and policy inference: 60805 fps total: 58133 epoch: 214/10000 frames: 27918336
+fps step: 61546 fps step and policy inference: 60628 fps total: 57991 epoch: 215/10000 frames: 28049408
+fps step: 60932 fps step and policy inference: 60004 fps total: 57203 epoch: 216/10000 frames: 28180480
+fps step: 60850 fps step and policy inference: 59951 fps total: 57251 epoch: 217/10000 frames: 28311552
+fps step: 62050 fps step and policy inference: 61123 fps total: 58398 epoch: 218/10000 frames: 28442624

@@ -1,0 +1,17 @@
+{"time":"2025-11-07T11:33:26.137851674+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T11:33:26.451468173+09:00","level":"INFO","msg":"stream: created new stream","id":"56r1camm"}
+{"time":"2025-11-07T11:33:26.4515209+09:00","level":"INFO","msg":"handler: started","stream_id":"56r1camm"}
+{"time":"2025-11-07T11:33:26.451570138+09:00","level":"INFO","msg":"stream: started","id":"56r1camm"}
+{"time":"2025-11-07T11:33:26.451575483+09:00","level":"INFO","msg":"sender: started","stream_id":"56r1camm"}
+{"time":"2025-11-07T11:33:26.45157641+09:00","level":"INFO","msg":"writer: started","stream_id":"56r1camm"}
+{"time":"2025-11-07T11:33:26.756691838+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-07T11:33:26.884638981+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-11-07T11:33:26.884804571+09:00","level":"INFO","msg":"stream: closing","id":"56r1camm"}
+{"time":"2025-11-07T11:33:27.15698967+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":14}
+{"time":"2025-11-07T11:33:36.876973049+09:00","level":"WARN","msg":"tensorboard: no root directory","error":"timed out after 10s"}
+{"time":"2025-11-07T11:33:36.8770247+09:00","level":"INFO","msg":"tensorboard: tracking new log directory","rootDir":{},"logDir":"LocalOrCloudPath(LocalPath=\"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/h1_flat/2025-11-07_11-33-11/summaries\")","namespace":""}
+{"time":"2025-11-07T11:33:36.877230176+09:00","level":"INFO","msg":"tensorboard: saving file","fileLocation":"/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/logs/rl_games/h1_flat/2025-11-07_11-33-11/summaries/events.out.tfevents.1762482806.home-MS-7D96","runPath":"logs/rl_games/h1_flat/2025-11-07_11-33-11/summaries/events.out.tfevents.1762482806.home-MS-7D96"}
+{"time":"2025-11-07T11:33:37.552384007+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-07T11:33:37.796021825+09:00","level":"INFO","msg":"handler: closed","stream_id":"56r1camm"}
+{"time":"2025-11-07T11:33:37.796065906+09:00","level":"INFO","msg":"sender: closed","stream_id":"56r1camm"}
+{"time":"2025-11-07T11:33:37.796075376+09:00","level":"INFO","msg":"stream: closed","id":"56r1camm"}

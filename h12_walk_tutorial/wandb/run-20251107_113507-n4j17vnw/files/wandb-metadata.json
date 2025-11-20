@@ -1,0 +1,13 @@
+{
+  "os":  "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.11.14",
+  "startedAt":  "2025-11-07T02:35:07.627776Z",
+  "program":  "/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/train.py",
+  "codePath":  "train.py",
+  "codePathLocal":  "train.py",
+  "email":  "lee081847@gmail.com",
+  "root":  "/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial",
+  "host":  "home-MS-7D96",
+  "executable":  "/home/home/miniconda3/envs/env_isaaclab/bin/python3",
+  "writerId":  "pyst4fxi4pcsarojq14s5qcfg20jhapi"
+}

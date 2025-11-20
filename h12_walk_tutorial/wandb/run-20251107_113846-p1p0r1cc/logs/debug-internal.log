@@ -1,0 +1,9 @@
+{"time":"2025-11-07T11:38:46.498053628+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T11:38:46.795110339+09:00","level":"INFO","msg":"stream: created new stream","id":"p1p0r1cc"}
+{"time":"2025-11-07T11:38:46.795198964+09:00","level":"INFO","msg":"stream: started","id":"p1p0r1cc"}
+{"time":"2025-11-07T11:38:46.795214281+09:00","level":"INFO","msg":"handler: started","stream_id":"p1p0r1cc"}
+{"time":"2025-11-07T11:38:46.79522544+09:00","level":"INFO","msg":"writer: started","stream_id":"p1p0r1cc"}
+{"time":"2025-11-07T11:38:46.795224783+09:00","level":"INFO","msg":"sender: started","stream_id":"p1p0r1cc"}
+{"time":"2025-11-07T11:38:47.061495252+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-07T11:38:47.282364876+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-11-07T11:38:47.447258318+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":2}

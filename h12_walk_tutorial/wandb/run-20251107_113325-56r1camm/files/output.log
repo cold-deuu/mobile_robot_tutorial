@@ -1,0 +1,40 @@
+Started to train
+Exact experiment name requested from command line: 2025-11-07_11-33-11
+seq_length: 4
+current training device: cuda:0
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py:261: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = torch.cuda.amp.GradScaler(enabled=self.mixed_precision)
+Error executing job with overrides: []
+Traceback (most recent call last):
+  File "/home/home/git/IsaacLab/source/isaaclab_tasks/isaaclab_tasks/utils/hydra.py", line 101, in hydra_main
+    func(env_cfg, agent_cfg, *args, **kwargs)
+  File "/home/home/cold_deuu/rl_tutorial/h12_walk_tutorial/train.py", line 253, in main
+    runner.run({"train": True, "play": False, "sigma": train_sigma})
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 178, in run
+    self.run_train(args)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 146, in run_train
+    agent = self.algo_factory.create(self.algo_name, base_name='run', params=self.params)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/object_factory.py", line 40, in create
+    return builder(**kwargs)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/torch_runner.py", line 57, in <lambda>
+    self.algo_factory.register_builder('a2c_continuous', lambda **kwargs : a2c_continuous.A2CAgent(**kwargs))
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/a2c_continuous.py", line 38, in __init__
+    self.model = self.network.build(build_config)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/models.py", line 33, in build
+    return self.Network(self.network_builder.build(self.model_class, **config), obs_shape=obs_shape,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/network_builder.py", line 555, in build
+    net = A2CBuilder.Network(self.params, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/network_builder.py", line 211, in __init__
+    self.load(params)
+  File "/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/network_builder.py", line 510, in load
+    self.units = params['mlp']['units']
+                 ~~~~~~^^^^^^^
+KeyError: 'mlp'
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

@@ -1,0 +1,60 @@
+Started to train
+Exact experiment name requested from command line: 2025-11-10_17-14-50
+seq_length: 4
+current training device: cuda:0
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/common/a2c_common.py:261: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = torch.cuda.amp.GradScaler(enabled=self.mixed_precision)
+build mlp: 128
+RunningMeanStd:  (1,)
+RunningMeanStd:  (128,)
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `reset()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/spaces/box.py:424: UserWarning: [33mWARN: Casting input x to numpy array.[0m
+  gym.logger.warn("Casting input x to numpy array.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `reset()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:227: UserWarning: [33mWARN: Expects `terminated` signal to be a boolean, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:231: UserWarning: [33mWARN: Expects `truncated` signal to be a boolean, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:130: UserWarning: [33mWARN: The obs returned by the `step()` method was expecting a numpy array, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `step()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/gymnasium/utils/passive_env_checker.py:245: UserWarning: [33mWARN: The reward returned by `step()` must be a float, int, np.integer or np.floating, actual type: <class 'torch.Tensor'>[0m
+  logger.warn(
+/home/home/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/rl_games/algos_torch/a2c_continuous.py:130: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=self.mixed_precision):
+fps step: 63139 fps step and policy inference: 60842 fps total: 56060 epoch: 1/10000 frames: 0
+fps step: 82632 fps step and policy inference: 81156 fps total: 76308 epoch: 2/10000 frames: 131072
+fps step: 82094 fps step and policy inference: 80640 fps total: 75856 epoch: 3/10000 frames: 262144
+fps step: 82472 fps step and policy inference: 80979 fps total: 76010 epoch: 4/10000 frames: 393216
+fps step: 81495 fps step and policy inference: 79996 fps total: 75305 epoch: 5/10000 frames: 524288
+fps step: 82057 fps step and policy inference: 80515 fps total: 75532 epoch: 6/10000 frames: 655360
+fps step: 83141 fps step and policy inference: 81589 fps total: 76889 epoch: 7/10000 frames: 786432
+fps step: 83101 fps step and policy inference: 81540 fps total: 76808 epoch: 8/10000 frames: 917504
+fps step: 83333 fps step and policy inference: 81765 fps total: 77085 epoch: 9/10000 frames: 1048576
+fps step: 84408 fps step and policy inference: 82796 fps total: 77749 epoch: 10/10000 frames: 1179648
+fps step: 84735 fps step and policy inference: 83121 fps total: 78181 epoch: 11/10000 frames: 1310720
+fps step: 86264 fps step and policy inference: 84542 fps total: 79069 epoch: 12/10000 frames: 1441792
+fps step: 88444 fps step and policy inference: 86688 fps total: 81385 epoch: 13/10000 frames: 1572864
+fps step: 89827 fps step and policy inference: 88021 fps total: 82301 epoch: 14/10000 frames: 1703936
+fps step: 89135 fps step and policy inference: 87342 fps total: 82000 epoch: 15/10000 frames: 1835008
+fps step: 93819 fps step and policy inference: 91844 fps total: 85850 epoch: 16/10000 frames: 1966080
+fps step: 93032 fps step and policy inference: 91096 fps total: 85158 epoch: 17/10000 frames: 2097152
+fps step: 97894 fps step and policy inference: 95737 fps total: 89260 epoch: 18/10000 frames: 2228224
+fps step: 98768 fps step and policy inference: 96522 fps total: 89943 epoch: 19/10000 frames: 2359296
+fps step: 97749 fps step and policy inference: 95504 fps total: 88896 epoch: 20/10000 frames: 2490368
+fps step: 100151 fps step and policy inference: 97864 fps total: 91033 epoch: 21/10000 frames: 2621440
+fps step: 100433 fps step and policy inference: 98127 fps total: 91304 epoch: 22/10000 frames: 2752512
+fps step: 101174 fps step and policy inference: 98769 fps total: 91613 epoch: 23/10000 frames: 2883584
+fps step: 101697 fps step and policy inference: 99162 fps total: 92219 epoch: 24/10000 frames: 3014656
+fps step: 104905 fps step and policy inference: 102327 fps total: 94896 epoch: 25/10000 frames: 3145728
+=> saving checkpoint 'logs/rl_games/h1_flat/2025-11-10_17-14-50/nn/last_h1_flat_ep_25_rew_-5.811908.pth'
+fps step: 106486 fps step and policy inference: 103980 fps total: 95943 epoch: 26/10000 frames: 3276800
+fps step: 108928 fps step and policy inference: 106330 fps total: 98144 epoch: 27/10000 frames: 3407872
+fps step: 110979 fps step and policy inference: 108316 fps total: 100200 epoch: 28/10000 frames: 3538944
+fps step: 110956 fps step and policy inference: 108299 fps total: 100113 epoch: 29/10000 frames: 3670016
+fps step: 111938 fps step and policy inference: 109235 fps total: 100498 epoch: 30/10000 frames: 3801088
+fps step: 112344 fps step and policy inference: 109606 fps total: 100910 epoch: 31/10000 frames: 3932160
+fps step: 112439 fps step and policy inference: 109695 fps total: 101338 epoch: 32/10000 frames: 4063232

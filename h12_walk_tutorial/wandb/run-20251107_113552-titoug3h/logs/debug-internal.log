@@ -1,0 +1,14 @@
+{"time":"2025-11-07T11:35:52.487752502+09:00","level":"INFO","msg":"stream: starting","core version":"0.22.3"}
+{"time":"2025-11-07T11:35:52.788488043+09:00","level":"INFO","msg":"stream: created new stream","id":"titoug3h"}
+{"time":"2025-11-07T11:35:52.788531775+09:00","level":"INFO","msg":"handler: started","stream_id":"titoug3h"}
+{"time":"2025-11-07T11:35:52.788602048+09:00","level":"INFO","msg":"stream: started","id":"titoug3h"}
+{"time":"2025-11-07T11:35:52.788636286+09:00","level":"INFO","msg":"writer: started","stream_id":"titoug3h"}
+{"time":"2025-11-07T11:35:52.788636852+09:00","level":"INFO","msg":"sender: started","stream_id":"titoug3h"}
+{"time":"2025-11-07T11:35:53.04524053+09:00","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2025-11-07T11:35:53.157872668+09:00","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-11-07T11:35:53.157935326+09:00","level":"INFO","msg":"stream: closing","id":"titoug3h"}
+{"time":"2025-11-07T11:35:53.369867634+09:00","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":7}
+{"time":"2025-11-07T11:35:54.31621795+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-07T11:35:54.56665221+09:00","level":"INFO","msg":"handler: closed","stream_id":"titoug3h"}
+{"time":"2025-11-07T11:35:54.566687405+09:00","level":"INFO","msg":"sender: closed","stream_id":"titoug3h"}
+{"time":"2025-11-07T11:35:54.566690745+09:00","level":"INFO","msg":"stream: closed","id":"titoug3h"}
